@@ -16,8 +16,7 @@ ResNet18로 Scratch와 Transfer Learning을 비교하고, **최소 baseline에�
 | `02_preprocessing.ipynb` | 흰색 패딩 vs 늘리기 vs 자르기 비교, DataLoader |
 | `03_baseline.ipynb` | Scratch · FE · FE+MLP · Partial · Full × seed 3개, 학습 곡선, CM, 세부 유형 분석 |
 | `04_error_analysis_vlm.ipynb` | 오분류 vs 같은 세부 유형의 맞힌 사진, VLM 체크리스트 분석, 개선 가설 |
-| `05_improvement_es.ipynb` | Full FT 기준 Early Stopping, Cosine(주기 30), 해상도 288, 좌우 뒤집기 |
-| `05b_improvement_ls_cosine.ipynb` | Cosine 주기 15, Label Smoothing 0.1, 조합, 앙상블 비교 |
+| `05_improvement.ipynb` | 튜닝·개선 실험 기록(관찰 → 가설 → 실험 → 결과 → 판단), seed 앙상블 · 결과: `results/improve_es`, `results/improve_ls` |
 | `06_final_test.ipynb` | 최종 설정 고정(SHA256) → Test 1회 평가, 클래스별·혼동 쌍·세부 유형·추론 비용 |
 
 ## 1. 데이터와 전처리
